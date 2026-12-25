@@ -103,22 +103,22 @@ filterButtons.forEach(button => {
 
 // 5. Mobile hamburger menu
 
+// 5. Mobile hamburger menu
 const menuBtn = document.querySelector("#menuBtn");
-const navbar = document.querySelector("#navbar");
+const navbar = document.querySelector(".nav-links");
 
 menuBtn.addEventListener("click", () => {
-
     const isOpen = navbar.classList.toggle("open");
 
     menuBtn.setAttribute("aria-expanded", isOpen);
+
     menuBtn.setAttribute(
         "aria-label",
         isOpen ? "Close navigation" : "Open navigation"
     );
 
-    menuBtn.textContent = isOpen ? "✕" : "☰";
+    document.body.style.overflow = isOpen ? "hidden" : "";
 });
-
 
 // 6. Close menu after clicking a navigation link
 
