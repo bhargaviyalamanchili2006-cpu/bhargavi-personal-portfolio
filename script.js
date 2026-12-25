@@ -105,7 +105,7 @@ filterButtons.forEach(button => {
 
 // 5. Mobile hamburger menu
 const menuBtn = document.querySelector("#menuBtn");
-const navbar = document.querySelector(".nav-links");
+const navbar = document.querySelector(".navbar");
 
 menuBtn.addEventListener("click", () => {
     const isOpen = navbar.classList.toggle("open");
@@ -131,6 +131,7 @@ document.querySelectorAll(".navbar a").forEach(link => {
         menuBtn.setAttribute("aria-expanded", "false");
         menuBtn.setAttribute("aria-label", "Open navigation");
         menuBtn.textContent = "☰";
+        document.body.style.overflow = "";
     });
 });
 
